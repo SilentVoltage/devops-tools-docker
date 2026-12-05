@@ -37,11 +37,11 @@ Ideal for **IaC developers**, **multi-cloud engineers**, and **CI/CD pipelines**
 | Alpine | 3.24 |
 | Python | 3.10 |
 | AWS CLI | 2.13.0 |
-| Azure CLI | 2.93.0 |
+| Azure CLI | 2.94.0 |
 | Google Cloud SDK | 443.0.0 |
-| OCI CLI | 3.96.3 |
-| Hetzner CLI | 1.70.2 |
-| kubectl | v1.37.2 |
+| OCI CLI | 3.97.1 |
+| Hetzner CLI | 1.72.0 |
+| kubectl | v1.37.3 |
 | kubectx / kubens | v0.11.0 |
 | Helm | v4.3.2 |
 | tfenv | v3.2.2 |
@@ -49,7 +49,7 @@ Ideal for **IaC developers**, **multi-cloud engineers**, and **CI/CD pipelines**
 | Terraform | 1.17.2 |
 | Terragrunt | 0.99.5 |
 | terraform-docs | 0.25.1 |
-| Proton Pass CLI | 2.7.1 |
+| Proton Pass CLI | 2.8.0 |
 
 ---
 
