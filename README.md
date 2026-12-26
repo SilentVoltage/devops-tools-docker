@@ -39,9 +39,9 @@ Ideal for **IaC developers**, **multi-cloud engineers**, and **CI/CD pipelines**
 | AWS CLI | 2.13.0 |
 | Azure CLI | 2.94.1 |
 | Google Cloud SDK | 443.0.0 |
-| OCI CLI | 3.99.0 |
+| OCI CLI | 3.99.1 |
 | Hetzner CLI | 1.72.1 |
-| kubectl | v1.37.4 |
+| kubectl | v1.38.0 |
 | kubectx / kubens | v0.11.0 |
 | Helm | v4.3.3 |
 | tfenv | v3.2.2 |
@@ -49,7 +49,7 @@ Ideal for **IaC developers**, **multi-cloud engineers**, and **CI/CD pipelines**
 | Terraform | 1.17.3 |
 | Terragrunt | 0.99.5 |
 | terraform-docs | 0.25.1 |
-| Proton Pass CLI | 2.8.1 |
+| Proton Pass CLI | 2.8.2 |
 
 ---
 
